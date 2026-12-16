@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Port",
+    "parent": "City"
+  },
+  {
+    "id": "City",
+    "parent": "Local"
+  },
+  {
+    "id": "Local",
+    "parent": "Door"
+  },
+  {
+    "id": "Door",
+    "parent": null
+  }
+]
