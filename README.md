@@ -1,6 +1,6 @@
 # Identify a parcel route endpoint
 
-**Postal networks** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3406) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#identify-a-parcel-route-endpoint)
+**Postal networks** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3406)
 
 **Which depot hands over the final parcel?** A delivery team wants the last handoff in the route. The final destination and the place that sends to it are two different points.
 
